@@ -1,4 +1,4 @@
-🐰Intermediate front-end ? Maybe . \
+🐰A frontend  . \
 🖥Development & O&M(starter).\
 😄Pixel Rabbit Member.\
 ⚔️Battle with 🦋.\
