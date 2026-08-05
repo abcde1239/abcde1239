@@ -1,13 +1,9 @@
-🐰A frontend  . \
-🖥Development & O&M(starter).\
 😄Pixel Rabbit Member.\
 ⚔️Battle with 🦋.\
 📮nwzxxabcde@gmail.com.\
 🏠 Developing...\
 📖 Developing...
-### <img src="https://github-readme-stats.vercel.app/api?username=abcde1239&count_private=true&show_icons=true&text_color=032030&icon_color=005792&title_color=005792&bg_color=f6f6e9" align="right">
 
-### <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abcde1239&layout=compact" align="right">
 
 <!--
 **abcde1239/abcde1239** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
